@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
-import '../widgets/custom_text_field.dart';
-import '../widgets/custom_elevated_button.dart';
-import '../core/app_colors.dart';
-import '../widgets/custom_google_button.dart';
-import '../widgets/custom_question_button.dart';
-import '../screens/signup_screen.dart';
+import '../../../core/widgets/custom_text_field.dart';
+import '../../../core/widgets/custom_elevated_button.dart';
+import '../../../core/theme/app_colors.dart';
+import '../../../core/widgets/custom_google_button.dart';
+import '../../../core/widgets/custom_question_button.dart';
+import 'signup_screen.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:google_sign_in/google_sign_in.dart';
-import '../screens/forget_password_screen.dart';
-import '../screens/main_screen.dart';
+import 'forget_password_screen.dart';
+import '../../events/views/main_screen.dart';
 
 class LoginScreen extends StatefulWidget {
   final Function(bool) onThemeChanged;

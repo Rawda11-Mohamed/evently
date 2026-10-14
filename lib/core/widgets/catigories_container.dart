@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import '../core/app_theme.dart';
+import '../theme/app_theme.dart';
 
 class CatigoriesContainer extends StatelessWidget {
   final String text;

@@ -1,12 +1,12 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
-import '../widgets/custom_text_field.dart';
-import '../widgets/custom_elevated_button.dart';
-import '../screens/main_screen.dart';
-import '../widgets/custom_google_button.dart';
-import '../widgets/custom_question_button.dart';
+import '../../../core/widgets/custom_text_field.dart';
+import '../../../core/widgets/custom_elevated_button.dart';
+import '../../events/views/main_screen.dart';
+import '../../../core/widgets/custom_google_button.dart';
+import '../../../core/widgets/custom_question_button.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import '../screens/login_screen.dart';
+import 'login_screen.dart';
 
 class SignupScreen extends StatefulWidget {
   final Function(bool) onThemeChanged;

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'search_events_screen.dart';
-import '../screens/home_screen.dart';
-import '../screens/search_events_screen.dart';
-import '../widgets/bottom_nav_bar_item.dart';
-import '../screens/profile_screen.dart';
+import 'home_screen.dart';
+import 'search_events_screen.dart';
+import '../../../core/widgets/bottom_nav_bar_item.dart';
+import '../../auth/views/profile_screen.dart';
 
 class MainScreen extends StatefulWidget {
   final Function(bool) onThemeChanged;

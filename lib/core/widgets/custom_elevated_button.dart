@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../core/app_theme.dart';
+import '../theme/app_theme.dart';
 
 class CustomElevatedButton extends StatelessWidget {
   final String text;

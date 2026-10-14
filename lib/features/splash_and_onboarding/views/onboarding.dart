@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
-import '../screens/main_screen.dart';
-import '../widgets/custom_elevated_button.dart';
-import '../screens/signup_screen.dart';
+import '../../events/views/main_screen.dart';
+import '../../../core/widgets/custom_elevated_button.dart';
+import '../../auth/views/signup_screen.dart';
 
 class Onboarding extends StatefulWidget {
   final Function(bool) onThemeChanged;
@@ -51,7 +51,7 @@ class OnboardingState extends State<Onboarding> {
             Center(
               child: SmoothPageIndicator(
                 controller: pageController,
-                count: 5,
+                count: 4,
                 effect: WormEffect(
                   dotHeight: 7,
                   dotWidth: 7,

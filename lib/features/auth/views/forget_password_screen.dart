@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../widgets/custom_elevated_button.dart';
+import '../../../core/widgets/custom_elevated_button.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 
 class ForgetPasswordScreen extends StatefulWidget {

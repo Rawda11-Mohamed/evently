@@ -1,10 +1,10 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import '../models/event_model.dart';
-import '../screens/add_event_screen.dart';
-import '../widgets/catigories_container.dart';
-import '../widgets/events_container.dart';
-import '../screens/event_details_screen.dart';
+import 'add_event_screen.dart';
+import '../../../core/widgets/catigories_container.dart';
+import '../../../core/widgets/events_container.dart';
+import 'event_details_screen.dart';
 
 class SearchEventsScreen extends StatefulWidget {
   @override

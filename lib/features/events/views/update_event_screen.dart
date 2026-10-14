@@ -2,8 +2,8 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import '../models/event_model.dart';
-import '../widgets/catigories_container.dart';
-import '../widgets/custom_elevated_button.dart';
+import '../../../core/widgets/catigories_container.dart';
+import '../../../core/widgets/custom_elevated_button.dart';
 
 class UpdateEventScreen extends StatefulWidget {
   final String description;
@@ -126,7 +126,7 @@ class _UpdateEventScreenState extends State<UpdateEventScreen> {
                     scrollDirection: Axis.horizontal,
                     children: [
                       CatigoriesContainer(
-                        text: 'Book club',
+                        text: 'Book',
                         icon: 'assets/icons/book_club_icon.svg',
                         isSelected: selectedCategory == 'Book Club',
                         onPressed: () {
@@ -233,7 +233,7 @@ class _UpdateEventScreenState extends State<UpdateEventScreen> {
                   children: [
                     SvgPicture.asset('assets/icons/calendar-add_icon.svg'),
 
-                    Spacer(),
+                    const SizedBox(width: 4),
 
                     Text(
                       'Event Time',

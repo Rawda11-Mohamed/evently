@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../screens/onboarding.dart';
+import 'onboarding.dart';
 
 class SplashScreen extends StatefulWidget {
   final Function(bool) onThemeChanged;

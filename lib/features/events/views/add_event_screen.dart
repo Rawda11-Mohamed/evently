@@ -2,8 +2,8 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import '../models/event_model.dart';
-import '../widgets/catigories_container.dart';
-import '../widgets/custom_elevated_button.dart';
+import '../../../core/widgets/catigories_container.dart';
+import '../../../core/widgets/custom_elevated_button.dart';
 
 class AddEventScreen extends StatefulWidget {
   const AddEventScreen({super.key});

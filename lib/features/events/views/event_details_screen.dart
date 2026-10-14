@@ -2,8 +2,8 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import '../models/event_model.dart';
-import '../widgets/catigories_container.dart';
-import '../screens/update_event_screen.dart';
+import '../../../core/widgets/catigories_container.dart';
+import 'update_event_screen.dart';
 
 class EventDetailsScreen extends StatefulWidget {
   final String description;
